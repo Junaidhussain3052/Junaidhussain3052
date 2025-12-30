@@ -1,4 +1,4 @@
-# 💫 About Me:
+# About Me:
 Hi, I’m Junaid , a backend & cloud-focused developer who enjoys building reliable systems and learning how real-world products scale.<br><br> I’m currently working on :-<br>-> Backend projects using Java (Spring Boot) and Python<br>-> Cloud & infrastructure projects on Microsoft Azure<br>-> Personal projects to strengthen system design and API development<br><br> I’m currently learning :-<br>-> Advanced cloud networking & infrastructure<br>-> System design for scalable applications<br>-> Writing cleaner, more maintainable code<br><br>Ask me about :-<br>-> Java, Python, SQL<br>-> Cloud basics (Azure, VMs, deployments)<br>-> APIs, backend fundamentals, and problem-solving
 
 
